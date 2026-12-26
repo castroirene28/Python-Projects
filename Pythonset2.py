@@ -4,10 +4,6 @@
 # Coding Exercise A-1 
  
  # Given Inputs and Equation Setup
- 
- # Time Spent : 4 Hours
- 
- # Collaborators: None
 
 # Enter Variables of Yearly Salary, Saved Portion, and Cost of Dream Home as floats
 
@@ -47,10 +43,6 @@ print("Number of months:", months)
 # Coding Exercise A-2
  
 # While Loop Logic
-
-# Time Spent : 4 Hours
-
-# Collaborators: None
 
 # Enter Variables of Yearly Salary, Saved Portion, and Cost of Dream Home as floats
 yearly_salary = float(input("Enter your yearly salary to start "))
