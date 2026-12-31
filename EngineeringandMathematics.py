@@ -1,7 +1,5 @@
 # Electrical and Mathematical Engineering Calculations In Python
 
-
-
 # Ohm's Law Calculator
 
 
@@ -190,3 +188,107 @@ integral = sp.integrate(f, x)
 print("Function =", f)
 print("Derivative =", derivative)
 print("Integral =", integral)
+
+# Mathematical Limits using SymPy
+
+# Import SymPy for symbolic calculations
+import sympy as sp
+
+# Define x as a symbolic variable
+x = sp.symbols('x')
+
+# Define the mathematical function
+f = (x**2 - 4) / (x - 2)
+
+# Calculate the limit as x approaches 2
+limit_value = sp.limit(f, x, 2)
+
+# Display the results
+print("Function =", f)
+print("Limit as x approaches 2 =", limit_value)
+
+
+# Kirchhoff's Voltage Law (KVL)
+
+# Display the supply voltage and voltage drops
+V_supply = 24
+V1 = 5
+V2 = 8
+V3 = 6
+
+# Calculate the remaining voltage drop
+V4 = V_supply - (V1 + V2 + V3)
+
+# Print the voltage values
+print("Supply Voltage =", V_supply, "V")
+print("Voltage Drop 1 =", V1, "V")
+print("Voltage Drop 2 =", V2, "V")
+print("Voltage Drop 3 =", V3, "V")
+print("Voltage Drop 4 =", V4, "V")
+
+# Check that all voltage drops equal the supply voltage
+Total_Voltage = V1 + V2 + V3 + V4
+
+print("Total Voltage Drops =", Total_Voltage, "V")
+
+
+# Kirchhoff's Current Law (KCL)
+
+# Display the total current entering the circuit
+I_total = 10
+
+# Display the current flowing through each branch
+I1 = 3
+I2 = 4
+
+# Calculate the remaining branch current
+I3 = I_total - I1 - I2
+
+# Print the current values
+print("Total Current =", I_total, "A")
+print("Branch Current 1 =", I1, "A")
+print("Branch Current 2 =", I2, "A")
+print("Branch Current 3 =", I3, "A")
+
+# Check the total current flowing through the branches
+Total_Current = I1 + I2 + I3
+
+print("Total Branch Current =", Total_Current, "A")
+
+# Solving Quadratic Equations
+
+# Import NumPy for mathematical calculations
+import numpy as np
+
+# Display the coefficients of the quadratic equation
+# x^2 - 5x + 6 = 0
+
+a = 1
+b = -5
+c = 6
+
+# Calculate the solutions using NumPy
+roots = np.roots([a, b, c])
+
+# Display the quadratic equation and its solutions
+print("Quadratic Equation: x^2 - 5x + 6 = 0")
+print("First Root =", roots[0])
+print("Second Root =", roots[1])
+
+# Electrical Energy Calculations
+
+# Display the power and time values
+P = 1500
+t = 2
+
+# Calculate the electrical energy used
+E = P * t
+
+# Convert the energy from Wh to kWh
+E_kWh = (P / 1000) * t
+
+# Print the calculated energy values
+print("Power =", P, "W")
+print("Time =", t, "Hours")
+print("Electrical Energy =", E, "Wh")
+print("Electrical Energy =", E_kWh, "kWh")
